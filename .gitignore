@@ -1,0 +1,7 @@
+# Local build artifacts (the source code and patched extension are tracked)
+dist/
+*.zip
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
